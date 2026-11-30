@@ -38,12 +38,10 @@ for (const route of ['', ...routes]) {
     .replace(/(<meta name="description" content=")[^"]+/, '$1' + escape(description))
     .replace('aria-label="Matriu de prioritats"></section>', 'aria-label="' + escape(locale.board) + '">' + headings + '</section>')
     .replace(/(data-i18n="([^"]+)"[^>]*>)[^<]*/g, (match, prefix, key) => prefix + escape(locale[key]))
-    .replace('id="example">Exemple', 'id="example">' + escape(locale.example))
     .replace('aria-label="Idioma"', 'aria-label="' + escape(locale.language) + '"')
     .replace('aria-label="Ajuda"', 'aria-label="' + escape(locale.help) + '"')
     .replace('aria-label="Descarrega"', 'aria-label="' + escape(locale.export) + '"')
-    .replaceAll('aria-label="Tanca"', 'aria-label="' + escape(locale.close) + '"')
-    .replace('aria-label="Tasques"', 'aria-label="' + escape(locale.task) + '"');
+    .replaceAll('aria-label="Tanca"', 'aria-label="' + escape(locale.close) + '"');
   writeFileSync((route || 'index') + '.html', html);
 }
 writeFileSync('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

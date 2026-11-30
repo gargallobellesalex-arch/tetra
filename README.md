@@ -14,7 +14,7 @@ Cada llengua té una pàgina pròpia, com ara `ca.html`, `es.html` o `fr.html`. 
 
 Codis: ca, en, es, zh (xinès simplificat), de, fr, it, pt (portuguès del Brasil), pl, ru, ar, hi, ja, ko, bn, id, ur, pcm, arz, mr, te, ha, tr.
 
-Les tasques personals es desen al navegador per origen web. Publicar en un domini diferent crea un espai de desament diferent. El botó central de descàrrega del tauler genera un fitxer de text. Els canvis al tauler d'exemple són temporals.
+Les tasques personals es desen al navegador per origen web. Publicar en un domini diferent crea un espai de desament diferent. Les tasques completades es queden ratllades al seu quadrant i es poden tornar a marcar com a pendents. El botó central de descàrrega del tauler genera un fitxer de text.
 
 Les traduccions es troben a locales.js. Per executar la web en local pots servir aquesta carpeta amb qualsevol servidor HTTP estàtic.
 
